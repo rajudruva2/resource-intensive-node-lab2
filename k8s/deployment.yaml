@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: workload-lab
-          image: YOUR_DOCKERHUB_USERNAME/resource-intensive-node-lab:v1
+          image: rajvam6806/resource-intensive-node-lab:v1
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
