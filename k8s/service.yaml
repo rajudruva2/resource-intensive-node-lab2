@@ -2,7 +2,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: workload-lab
-  namespace: resource-lab
+  namespace: resource-lab1
 spec:
   type: NodePort
   selector:
