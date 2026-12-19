@@ -1,0 +1,13 @@
+{
+  "name": "resource-intensive-node-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Configurable CPU and memory workload for Kubernetes resource labs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
