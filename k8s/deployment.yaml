@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: workload-lab
-  namespace: resource-lab
+  namespace: resource-lab1
 spec:
   replicas: 1
   selector:
